@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the paper and this repository."
+title: "The sharp logarithmic Sobolev inequality for a sphere in a linear field: Lean formalization"
+type: software
+authors:
+  - family-names: "Pugachev"
+    given-names: "Tyler"
+license: Apache-2.0
+version: "1.0"
+date-released: "2026-12-21"

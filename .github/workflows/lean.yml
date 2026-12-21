@@ -1,0 +1,16 @@
+name: Lean
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: leanprover/lean-action@v1
+      - name: Verify the kernel dependencies
+        run: |
+          lake env lean TiltedSphere/Audit.lean > "$RUNNER_TEMP/axioms.txt"
+          diff -u audit/axioms.txt "$RUNNER_TEMP/axioms.txt"
