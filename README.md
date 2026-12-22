@@ -3,7 +3,8 @@
 [![Lean](https://github.com/PugTy/log-sobolev-sphere-linear-field/actions/workflows/lean.yml/badge.svg)](https://github.com/PugTy/log-sobolev-sphere-linear-field/actions/workflows/lean.yml)
 
 This repository contains a Lean 4 proof, checked against Mathlib, of the main results of the paper
-*The sharp logarithmic Sobolev inequality for a sphere in a linear field* (T. Pugachev, 2026).
+[*The sharp logarithmic Sobolev inequality for a sphere in a linear field*](https://hexagonmath.org/abs/2612.05558v1)
+(T. Pugachev, 2026, Hexagon preprint 2612.05558).
 
 On the unit sphere S^d (d ≥ 1) with the tilted measure dν = e^{κz} dσ / Z(κ), κ ≥ 0,
 
